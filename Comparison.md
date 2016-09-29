@@ -1,4 +1,4 @@
-# Speed
+## Speed
 
 PorthoMCL is much faster than OrthoMCL.
 
@@ -91,7 +91,7 @@ PorthoMCL is much faster than OrthoMCL.
 
 
 
-# OrthoMCL Bug
+## OrthoMCL Bug
 
 OrthoMCL's definition for pairs from [their documentation](https://docs.google.com/document/d/1RB-SqCjBmcpNq-YbOYdFxotHGuU7RK_wqxqDAMjyP_w/pub) is as follow:
 
