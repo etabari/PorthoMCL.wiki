@@ -1,6 +1,6 @@
 # PorthoMCL
 
-Instead of using the simple `porthomcl.sh` [script](Run fast) you can use this manual to perform all the steps separately. 
+Instead of using the simple `porthomcl.sh` [script](Run Fast) you can use this manual to perform all the steps separately. 
 
 # Requirements
 
