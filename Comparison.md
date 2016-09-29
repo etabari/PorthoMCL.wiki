@@ -1,6 +1,9 @@
 ## Speed
 
-PorthoMCL is much faster than OrthoMCL. To compare the computational efficiency of PorthoMCL against OrthoMCL, we applied the two programs to 10, 50, 100 and 500 randomly selected bacterial genomes. As OrthoMCL was not implemented for parallel computing, we ran both programs on a single computing node with four cores and 32GB of RAM to make the comparison fair.
+PorthoMCL is much faster than OrthoMCL. 
+
+To compare the computational efficiency of PorthoMCL against OrthoMCL, we applied the two programs to 10, 50, 100 and 500 randomly selected bacterial genomes. As OrthoMCL was not implemented for parallel computing, we ran both programs on a single computing node with four cores and 32GB of RAM to make the comparison fair. PorthoMCL outperformed OrthoMCL in all sizes of datasets in runtime, and it is noteworthy noting that OrthoMCL failed to handle the data size of 500 genomes due to a memory error.
+
 
 
 <table >
