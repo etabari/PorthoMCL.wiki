@@ -1,4 +1,3 @@
-# PorthoMCL
 Parallel implementation of OrthoMCL
 
 
