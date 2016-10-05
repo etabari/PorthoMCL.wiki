@@ -12,5 +12,9 @@ rm  downloaded/0.input_faa/*.txt
 gunzip *
 ```
 
+If you need all the files from a folder in GenBank, for any reason, do this:
 
+```bash
+./download_genbank.py -a -n -d /genomes/genbank/a_folder all_genbank
+```
 
