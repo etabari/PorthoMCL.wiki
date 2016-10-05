@@ -9,11 +9,13 @@ PorthoMCL is much faster and scalable than OrthoMCL.
 
 #How to run
 
-you can use the supplied [script](Run Fast) to run porthomcl on a single machine. 
+You can use the supplied **[script](Run Fast)** to run porthomcl on a single machine. 
 
 Or you can use the [Detailed Manual](Manual) to run steps as you wish.
 
 We also have provided a template for Torque job schedulers.
+
+Additionally you can use this [script](Download from Genbank) to retrieve protein sequences from Genbank.
 
 # Requirements
 
