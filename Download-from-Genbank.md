@@ -9,7 +9,7 @@ All you need to do is to
 ```bash
 ./download_genbank.py -g Escherichia_coli -f downloaded/0.input_faa
 rm  downloaded/0.input_faa/*.txt
-gunzip *
+gunzip downloaded/0.input_faa/*
 ```
 
 type `./download_genbank.py -h` for help on other possible options.
