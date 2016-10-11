@@ -7,7 +7,7 @@ All you need to do is to
 * gunzip files
 
 ```bash
-./download_genbank.py -g Escherichia_coli -f downloaded/0.input_faa
+./download_genbank.py -g Escherichia_coli -f -m downloaded/0.input_faa 2>error.txt
 
 cd downloaded/0.input_faa/
 find . -name "*.text" -print0 | xargs -0 rm
