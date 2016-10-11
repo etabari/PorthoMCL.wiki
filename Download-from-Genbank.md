@@ -8,8 +8,10 @@ All you need to do is to
 
 ```bash
 ./download_genbank.py -g Escherichia_coli -f downloaded/0.input_faa
-rm  downloaded/0.input_faa/*.txt
-gunzip downloaded/0.input_faa/*
+
+cd downloaded/0.input_faa/
+find . -name "*.text" -print0 | xargs -0 rm
+find . -name "*.gz" -print0 | xargs -0 gunzip
 ```
 
 type `./download_genbank.py -h` for help on other possible options.
