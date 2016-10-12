@@ -37,9 +37,20 @@ Run PorthoMCL for the provided sample, from the repository folder
 ./porthomcl.sh -t 8 -f 4 sample
 ```
 
-### Protein ID Field
+### Genome ID
+With `-n` parameter, you can select how your genomes/chromosomes/assemblies be treated as your genome ID. 
 
-Note that, with `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
+It accepts a regular expression and its default value is `(.+)\..+`. This means to use the whole file name without the extension as the genome ID. 
+It needs to have a group in it.
+
+Other options:
+* you can use `(.*)` for whole file name. 
+* Tf all your files are like NC_xxxxx.faa you can use `NC_(.*)\.faa` just to use the number
+* The new Genbank assembly files downloaded by this (script)[Download from Genbank] are like: Genome_Assembly_protein.faa. You can use `(.*)_protein\.faa`
+
+### Protein ID
+
+With `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
 ```
 >gi|16127995|ref|NP_414542.1| thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
 ```
