@@ -22,6 +22,7 @@ Options can be:
 |  Options|                			|    Description                                                              
 |--------|--------------------------|-----------------------------------------------------------------------------
 |   -h   | --help 	 			    | Prints this help.              
+|   -f   | --field	  		| ID Field in input Fasta Files (default=1)
 |   -t   | --num_threads	  		| An integer number identifying the number of processes/threads to be used (default=4)
 |   -s   | --startat				| Step to start at, in cace you stopped after a specific step, you can restart by runing from a step (values: 1-8. default=1)         
 |   -e   | --endafter				| Step to finish after, in cace you want to stop after a specific step, such as running the blasts. (values: 1-8. default=8)    
@@ -33,5 +34,17 @@ Example:
 Run PorthoMCL for the provided sample, from the repository folder
 
 ```bash
-./porthomcl.sh -t 8 -l . sample
+./porthomcl.sh -t 8 -f 4 sample
 ```
+
+## Protein ID Field
+
+Note that, with `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
+```
+>gi|16127995|ref|NP_414542.1| thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
+```
+Newer Genbank assemblies, the header is formatted as: 
+```
+>AAC73112.1 thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
+```
+So you'll be using `-f 1` to get `AAC73112.1`.
