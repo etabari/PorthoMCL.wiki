@@ -41,14 +41,18 @@ orthomclAdjustFasta NC_000913 sample/0.input_faa/NC_000913.faa 4
 ```
 
 If you have downloaded faa files from NCBI (for example [GenBank](Download From Genbank))
-We have supplied a bash script to run `orthomclAdjustFasta` on all faa files and produce the proper fasta files.
+you can use `porthomcl.sh` and make it run only the first step (`-s 1 -e 1`)
 
 ```bash
-cd sample/1.compliantFasta
-orthomclAdjustFastaAll.sh <input_folder>
+porthomcl.sh -s 1 -e 1 -f 4 sample
 ```
 
 In the sample run, the results of this step is copied to sample/1.compliantFasta
+
+Note that, with `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
+```
+>gi|16127995|ref|NP_414542.1| thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
+```
 
 
 #### 1.1 Taxon List file
