@@ -49,16 +49,7 @@ porthomcl.sh -s 1 -e 1 -f 4 sample
 
 In the sample run, the results of this step is copied to sample/1.compliantFasta
 
-Note that, with `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
-```
->gi|16127995|ref|NP_414542.1| thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
-```
-Newer Genbank assemblies, the header is formatted as: 
-```
->AAC73112.1 thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
-```
-So you'll be using `-f 1` to get `AAC73112.1`.
-
+NOTE: Check for `-f` and `-n` parameters in [here](Run Fast#genome-id)
 #### 1.1 Taxon List file
 
 Although we could have listed the compliantFasta folder like the original orthomcl, but we find it very inefficient. 
