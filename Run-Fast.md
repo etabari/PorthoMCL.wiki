@@ -37,7 +37,7 @@ Run PorthoMCL for the provided sample, from the repository folder
 ./porthomcl.sh -t 8 -f 4 sample
 ```
 
-## Protein ID Field
+### Protein ID Field
 
 Note that, with `-f` parameter you can select which field in the input file to be used. In this example we are using the 4th column of the header which for the following line will be `NP_414542.1`.
 ```
