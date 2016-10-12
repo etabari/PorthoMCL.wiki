@@ -53,7 +53,11 @@ Note that, with `-f` parameter you can select which field in the input file to b
 ```
 >gi|16127995|ref|NP_414542.1| thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
 ```
-
+Newer Genbank assemblies, the header is formatted as: 
+```
+>AAC73112.1 thr operon leader peptide [Escherichia coli str. K-12 substr. MG1655]
+```
+So you'll be using `-f 1` to get `AAC73112.1`.
 
 #### 1.1 Taxon List file
 
