@@ -46,7 +46,7 @@ It needs to have a group in it.
 Other options:
 * you can use `(.*)` for whole file name. 
 * Tf all your files are like NC_xxxxx.faa you can use `NC_(.*)\.faa` just to use the number
-* The new Genbank assembly files downloaded by this (script)[Download from Genbank] are like: Genome_Assembly_protein.faa. You can use `(.*)_protein\.faa`
+* The new Genbank assembly files downloaded by this [script](Download from Genbank) are like: Genome_Assembly_protein.faa. You can use `(.*)_protein\.faa`
 
 ### Protein ID
 
