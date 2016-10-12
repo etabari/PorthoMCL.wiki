@@ -22,6 +22,7 @@ Options can be:
 |  Options|                			|    Description                                                              
 |--------|--------------------------|-----------------------------------------------------------------------------
 |   -h   | --help 	 			    | Prints this help.              
+|   -n   | --nameregex	  		| a regular expression to treat file names (default behaviour remove extention (.+)\..+)
 |   -f   | --field	  		| ID Field in input Fasta Files (default=1)
 |   -t   | --threads	  		| An integer number identifying the number of processes/threads to be used (default=4)
 |   -s   | --startat				| Step to start at, in cace you stopped after a specific step, you can restart by runing from a step (values: 1-8. default=1)         
