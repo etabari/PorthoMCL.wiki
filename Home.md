@@ -9,8 +9,8 @@ PorthoMCL is much faster and scalable than OrthoMCL.
 
 Please cite PorthoMCL's paper if you used it in your research:
 
-**PorthoMCL: Parallel orthology prediction using MCL for the realm of massive genome availability**
-_Ehsan Tabari and Zhengchang Su_
+**PorthoMCL: Parallel orthology prediction using MCL for the realm of massive genome availability**<br>
+_Ehsan Tabari and Zhengchang Su_<br>
 Big Data Analytics 2017 2:4 DOI: [10.1186/s41044-016-0019-8](http://bdataanalytics.biomedcentral.com/articles/10.1186/s41044-016-0019-8)
 
 
