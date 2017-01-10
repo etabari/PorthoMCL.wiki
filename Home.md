@@ -6,6 +6,7 @@ The workflow of PorthoMCL is similar to that of OrthoMCL. However, instead of de
 
 PorthoMCL is much faster and scalable than OrthoMCL.
 
+## Citing PorthoMCL
 
 Please cite PorthoMCL's paper if you used it in your research:
 
