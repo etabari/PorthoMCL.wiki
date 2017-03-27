@@ -27,7 +27,7 @@ The starting data is located in sample/0.input_faa
 <!--  =============================================================================================================== -->
 ## Step 1: Prepare the input sequences.
 
-This is EXACTLY like the 5th step of OrhtoMCL. In this step fasta file will be generated to have sequence and protein identifiers.
+This is EXACTLY like the 5th step of OrthoMCL. In this step fasta file will be generated to have sequence and protein identifiers.
  
 You must run `orthomclAdjustFasta` on your input fasta files. orthomclAdjustFasta creates output in the same folder it's ran. 
 
@@ -70,7 +70,7 @@ This file is going to be used in the most of the steps to follow.
 <!--  =============================================================================================================== -->
 ## Step 2: Filter the input 
 
-This is EXACTLY like the 6th step of OrhtoMCL. 
+This is EXACTLY like the 6th step of OrthoMCL. 
 This step produces a single goodProteins.fasta file to run BLAST on.  
 It filters away poor-quality sequences (placing them in poorProteins.fasta).  
 The filter is based on length and percent stop codons.
@@ -208,7 +208,7 @@ _It's better to run this as a job on the cluster rather than running it interact
 <!--  = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = -->
 <!--  =============================================================================================================== -->
 ## Step 4: Parse BLAST results
-This is a little different from the 8th step of OrhtoMCL. 
+This is a little different from the 8th step of OrthoMCL. 
 This step parses NCBI BLAST tabular output format into the format that can be loaded into the orthomcl database. 
 
 This will serve as an input to the next step. 
@@ -413,7 +413,7 @@ You can run this code in parallel with different values for -x. An example of su
 <!--  =============================================================================================================== -->
 ## Step 8: Running MCL
 
-This is EXACTLY like the last step of OrhtoMCL. 
+This is EXACTLY like the last step of OrthoMCL. 
 You just need to run MCL on outputs of the steps 6 and 7:
 
 Just notice that **-t** will set the number of processors you have to use for MCL. 
